@@ -1,0 +1,101 @@
+/* The live deck supplies the scene, HUD, controls, console and mobile navigation. */
+.practice .connection #toggle { background: var(--ui-accent); border-color: transparent; padding-inline: 16px; }
+.practice #restart { min-height: 40px; font-size: 13px; }
+.practice .practice-callout { min-height: 56px; padding-block: 9px; }
+.practice .practice-callout strong { white-space: nowrap; }
+.practice .practice-callout button { margin-left: auto; font-size: 13px; white-space: nowrap; }
+.practice .scene-shell .boost-card[data-boost="heal"] { --boost-accent: #a4e5ca; }
+.practice .scene-shell .race-ship > .vital-bar { padding: 2px 6px; }
+.practice #practice-radio { display: block; color: var(--ui-accent); margin-top: 5px; font-size: 12px; }
+.practice #boost-rules { font-size: 12px; }
+.practice .score-identity strong { color: var(--ui-text); }
+.practice .score-row.own .score-identity strong { color: var(--ui-accent); }
+.practice .practice-rewards { padding: 20px; }
+.practice .practice-rewards strong { color: var(--ui-accent); }
+.practice .race-workspace { scroll-margin-top: calc(var(--header-height) + 70px); }
+.practice #replay { margin-top: 6px; }
+@media (max-width: 640px) {
+  .practice .connection #toggle { min-height: 40px; padding: 8px 10px; font-size: 12px; }
+  .practice .practice-callout strong { font-size: 13px; }
+  .practice .practice-callout span { grid-row: 2; grid-column: 1 / -1; }
+  .practice .practice-callout button { grid-row: 1; grid-column: 2; padding: 6px 12px; }
+  .practice .practice-callout button[hidden] { display: none; }
+  .practice .chainbar { flex-wrap: wrap; }
+  .practice .scene-shell .arena .race-ship.tank, .practice .scene-shell .arena .race-ship.fighter { top: 16px; }
+  .practice .scene-shell #boost-availability { font-size: 12px; }
+  .practice #boost-rules { font-size: 11px; }
+  .practice .scene-shell .boost-icon { max-width: 100%; }
+  .practice .scene-shell .boost-icon > svg { left: 50%; transform: translateX(-50%); }
+  .practice .scene-shell .armory .inline-form button { padding-inline: 5px; }
+}
+
+.practice #practice-advice:not(:empty) { display: block; color: var(--ui-blue); margin-top: 5px; }
+.practice .finish-animation img { width: 68px; height: 45px; object-fit: contain; }
+.practice .vital-label strong { margin-left: 3px; }
+.practice.flying .tabs { position: static; }
+@media (min-width: 641px) {
+  .practice .scene-shell .arena .race-ship > img { height: clamp(155px, 16vw, 190px); }
+  .practice .scene-shell .arena .race-ship.racer > img { height: clamp(195px, 19vw, 225px); }
+}
+@media (max-width: 640px) {
+  .practice.flying .mobile-game-nav { display: none; }
+  .practice .scene-shell .arena { min-height: 440px; height: 440px; }
+  .practice .scene-shell .arena .race-ship > img { height: 80px; }
+  .practice .scene-shell .arena .race-ship.racer > img { height: 108px; }
+  .practice .scene-shell .arena .race-fleet { top: 169px; }
+  .practice .scene-shell .arena .race-ship > .vital-bar { margin: 3px auto; padding: 1px 3px; }
+  .practice .scene-shell #pilot-warp { font-size: 13px; white-space: normal; }
+  .practice .scene-shell #pilot-stats { gap: 1px 0; }
+  .practice .scene-shell .armory .inline-form { gap: 6px; }
+}
+
+.practice .scene-shell .armory .inline-form label { min-width: 0; }
+.practice .scene-shell .armory .inline-form input { max-width: 100%; }
+@media (min-width: 641px) and (max-width: 720px) {
+  .practice .scene-shell .armory { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'skills' 'detail' 'purchase' 'rules'; }
+}
+
+.practice .practice-result:not([hidden]) {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px; padding: 12px 14px; margin-bottom: 12px; border-radius: 8px;
+  background: #362c20; border: 1px solid #977144; color: var(--ui-accent);
+}
+.practice .practice-result button { padding: 8px 12px; font-size: 13px; }
+.practice .race-console .score-row.practice-winner { border-color: #ebba71; background: #382f22; }
+.practice .winner-badge { color: var(--ui-accent); font-size: 12px; }
+.practice .scene-state[data-mode=paused] { color: var(--ui-accent); }
+@media (max-width: 640px) {
+  .practice .race-end-dialog .finish-animation { margin: 8px 0; }
+  .practice .race-end-dialog #race-end-summary > h3 { font-size: 23px; margin-bottom: 6px; }
+  .practice .race-end-dialog p { margin-bottom: 8px; }
+  .practice .race-end-dialog .race-fleet { min-height: 0; padding-block: 4px; margin-block: 6px; }
+  .practice .race-end-dialog .race-ship > img { height: 85px; }
+  .practice .race-end-dialog .race-ship.racer > img { height: 100px; }
+}
+
+.practice .scene-shell #pilot-stats #pilot-distance { font-variant-numeric: tabular-nums; }
+
+@media (max-width: 900px) {
+  .practice .scene-shell #pilot-stats > div { padding-inline: 5px; }
+  .practice .scene-shell #pilot-stats #pilot-speed, .practice .scene-shell #pilot-stats #pilot-acceleration { font-size: 15px; letter-spacing: 0; }
+  .practice .scene-shell #pilot-stats #pilot-distance { font-size: 23px; }
+  .practice .scene-shell #pilot-stats #warp-clock { letter-spacing: 0; white-space: nowrap; }
+}
+@media (max-width: 380px) {
+  .practice .scene-shell #pilot-stats { grid-template-columns: 1.05fr 1.25fr 1fr 1.05fr; }
+  .practice .scene-shell #pilot-stats > div { padding-inline: 3px; }
+  .practice .scene-shell #pilot-stats #pilot-speed, .practice .scene-shell #pilot-stats #pilot-acceleration { font-size: 13px; }
+  .practice .scene-shell .vital-label { display: flex; justify-content: space-between; font-size: 8px; letter-spacing: 0; }
+  .practice .scene-shell .vital-label strong { font-size: 8px; letter-spacing: 0; }
+  .practice .scene-shell .arena .race-ship > img { height: 72px; }
+  .practice .scene-shell .arena .race-ship.racer > img { height: 98px; }
+  .practice .scene-hud .cycle-pool-values strong { font-size: 18px; }
+}
+
+.practice .practice-callout img { object-fit: contain; }
+@media (max-width: 640px) {
+  .practice .practice-callout { grid-template-columns: 42px minmax(0,1fr) auto; gap: 6px; }
+  .practice .practice-callout img { width: 42px; height: 36px; }
+  .practice .practice-callout strong { white-space: normal; }
+  .practice .practice-callout button { grid-column: 3; }
+}

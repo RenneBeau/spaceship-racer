@@ -1,0 +1,13 @@
+[package]
+name = "game-common"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+cosmwasm-std.workspace = true
+cosmwasm-schema.workspace = true
+cw-storage-plus.workspace = true
+serde = { version = "1.0", default-features = false, features = ["derive"] }
+sha2 = "0.10"
+cw20.workspace = true

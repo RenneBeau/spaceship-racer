@@ -1,0 +1,510 @@
+.flight-deck {
+  --ui-bg: #0c111b;
+  --ui-panel: #131d2b;
+  --ui-raised: #1a2738;
+  --ui-border: #36465c;
+  --ui-text: #f0f5ff;
+  --ui-muted: #aebdd1;
+  --ui-accent: #ffd18d;
+  --ui-blue: #a8e8f4;
+  --header-height: 68px;
+  background: var(--ui-bg);
+  color: var(--ui-text);
+  font-size: 15px;
+}
+.flight-deck .stars {
+  background: radial-gradient(ellipse at 82% 0, #263b51 0, transparent 38rem);
+  opacity: .6;
+}
+.flight-deck h1, .flight-deck h2, .flight-deck h3 { letter-spacing: -.015em; }
+.flight-deck .topbar {
+  background: #101725f5;
+  border-color: #3a4b64;
+  box-shadow: none;
+}
+.flight-deck .brand { color: #f4f8ff; font-size: 23px; letter-spacing: .075em; }
+.flight-deck .brand small { color: #aabbd0; font-size: 10px; }
+.flight-deck .brand > svg { width: 31px; height: 31px; padding: 5px; border: 1px solid #94754b; border-radius: 8px; }
+.flight-deck .connection #connect { background: var(--ui-accent); border-color: transparent; padding-inline: 16px; }
+.flight-deck .connection .badge { background: #1a293a; border-color: #415875; color: #e0edfb; }
+.flight-deck .resource-dock { background: #121b2a; }
+.flight-deck .resource-token { background: var(--ui-raised); border-color: var(--ui-border); }
+.flight-deck .resource-token small { color: var(--ui-muted); }
+.flight-deck .shell { max-width: 1440px; padding: 16px clamp(14px, 3vw, 36px) 0; }
+.chainbar-links { display: flex; align-items: center; gap: 16px; }
+.chainbar-links a { color: var(--ui-blue); font-weight: 650; font-size: 12px; text-decoration: none; white-space: nowrap; }
+.chainbar-links a:hover { text-decoration: underline; }
+.flight-deck .chainbar { padding: 6px 0 11px; color: var(--ui-muted); font: 11px/1.5 ui-monospace, monospace; }
+.flight-deck #pause-banner { color: #ffdeb0; background: #292319; border-color: #715737; }
+.flight-deck .tabs {
+  gap: 5px;
+  padding: 5px;
+  border: 1px solid var(--ui-border);
+  border-radius: 11px;
+  background: #141d2af5;
+}
+.flight-deck .tabs button[data-tab], .flight-deck .tabs .tab-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  gap: 8px;
+  padding: 8px 13px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: var(--ui-muted);
+  font: 650 13px/1.3 system-ui, sans-serif;
+  letter-spacing: 0;
+  text-decoration: none;
+  text-transform: none;
+}
+.flight-deck .tabs button[data-tab]::before { content: none; }
+.flight-deck .tabs button.selected { background: #3b2e20 !important; color: var(--ui-accent); border-color: #81613c; }
+.flight-deck .tabs button:hover, .flight-deck .tabs .tab-link:hover { background: var(--ui-raised) !important; color: var(--ui-text); }
+.flight-deck .tabs .tab-link { color: var(--ui-accent); }
+.flight-deck .view-tools { margin: 12px 0 18px; }
+.flight-deck .view-tools .guide-toolbar > button, .flight-deck .view-tools .spectator-tools summary {
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--ui-panel);
+  border-color: var(--ui-border);
+  color: var(--ui-text);
+  font-size: 13px;
+}
+.flight-deck .view-tools .guide-toolbar > .info-button { width: 40px; min-width: 40px; padding: 0; }
+.flight-deck .flight-guide { margin: 0 0 18px; }
+.flight-deck .guide-note a { color: var(--ui-blue); }
+.flight-deck .eyebrow { color: var(--ui-blue); font-size: 11px; }
+.flight-deck .panel, .flight-deck .card {
+  background: var(--ui-panel);
+  border-color: var(--ui-border);
+  border-radius: 13px;
+  box-shadow: none;
+}
+.flight-deck .panel h2, .flight-deck .card h2 { font-size: clamp(23px, 3vw, 30px); }
+.flight-deck .section-head h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1; }
+.flight-deck [data-panel]:not([data-panel="game"]) > .panel { margin-bottom: 14px; }
+.flight-deck button.secondary { background: var(--ui-raised); border-color: #4a5d77; }
+.flight-deck .badge { color: #cbdaed; background: #1e2d40; border-color: #455d78; }
+.flight-deck input, .flight-deck select { background: #0e1624; border-color: #4b5e79; }
+.flight-deck .ship-card-body > p, .flight-deck .ship-card-body > small, .flight-deck .checkout-note { color: var(--ui-muted); font-size: 13px; }
+.flight-deck .ship-card-body > strong, .flight-deck .purchase-price, .flight-deck #purchase-summary h3 { color: var(--ui-accent); }
+.flight-deck [data-panel="hangar"] .hangar-intro { margin-block: 0 18px; border-radius: 15px; }
+.flight-deck .fleet-ship { background: #141e2c !important; }
+.flight-deck .ship-art { background: radial-gradient(ellipse at 50% 50%, #304e70, transparent 75%); }
+.flight-deck .fleet-ship.tank .ship-art { background: radial-gradient(ellipse, #305561, transparent 75%); }
+.flight-deck .fleet-ship.fighter .ship-art { background: radial-gradient(ellipse, #614653, transparent 75%); }
+.flight-deck .ship-level-summary > div { background: #111a28; }
+.flight-deck .fleet-ship.owned, .flight-deck .profile-fleet .ready { border-color: #589e90; }
+.flight-deck .fleet-ship.unowned .owned-level { color: var(--ui-muted); background: var(--ui-bg); border-color: var(--ui-border); }
+.flight-deck .profile-fleet .absent img { filter: grayscale(1); opacity: .3; }
+.flight-deck .profile-fleet .ready small, .flight-deck .scene-shell .arena .race-ship.ready > small {
+  color: #a7f9e3; font-size: 12px; font-weight: 650; line-height: 1.35; text-wrap: balance;
+}
+.flight-deck .scene-shell .arena .race-ship.ready > small {
+  width: fit-content; margin: 4px auto; padding: 4px 8px; border-radius: 6px; background: #10332fee;
+}
+.flight-deck .ship-upgrade-actions button { min-height: 44px; }
+.flight-deck .game-dialog, .flight-deck .info-card { background: #152034; border-color: #61758f; border-radius: 13px; }
+.flight-deck .game-dialog p { font-size: 13px; }
+.flight-deck footer {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 4px 16px; opacity: 1; color: var(--ui-muted);
+}
+.flight-deck footer span { display: inline; float: none; margin: 0; }
+.flight-deck footer a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ui-blue); font-size: 13px; font-weight: 650; }
+
+/* The scene remains in its existing layout; frame the live controls separately. */
+.flight-deck .race-main.scene-shell { border-radius: 15px; border-color: #566d87; box-shadow: 0 12px 36px #0005; }
+.flight-deck .scene-shell .arena { background: linear-gradient(180deg, #0b1528b5, #10192d24 48%, #0c1323d9); border-radius: 0; }
+.flight-deck .scene-shell .arena::before { opacity: .1; }
+.flight-deck .scene-hud { background: #131d2bef; border: 1px solid #536b87; border-radius: 9px; }
+.flight-deck .scene-hud .stat span, .flight-deck .scene-hud .cycle-pool-values small { color: #c1d3e6; }
+.flight-deck .scene-hud .stat small { color: #b7c8df; }
+.flight-deck .scene-shell .arena .race-ship > strong, .flight-deck .scene-state { background: #0d1626e8; }
+.flight-deck .scene-shell .armory { border-radius: 0; background: #111c2c; }
+.flight-deck .scene-shell .boost-card { border-radius: 8px; }
+.flight-deck .scene-shell .armory .inline-form button { border-radius: 7px; }
+.flight-deck .scene-shell .boost-stat-grid dt, .flight-deck .scene-shell #boost-rules { color: var(--ui-muted); }
+.flight-deck .race-console { border: 1px solid var(--ui-border); border-radius: 12px; background: var(--ui-panel); }
+.flight-deck .console-tabs { border-color: var(--ui-border); background: #172335; }
+.flight-deck .console-tabs button { font: 650 13px/1.4 system-ui, sans-serif; min-height: 44px; letter-spacing: 0; color: var(--ui-muted); text-transform: none; }
+.flight-deck .console-tabs button.selected { color: var(--ui-accent); border-bottom-color: var(--ui-accent); background: #352b20; }
+.flight-deck .race-console .score-row, .flight-deck .race-console .race-sidebar > .panel { border-radius: 8px; }
+
+@media (max-width: 640px) {
+  .flight-deck { --header-height: 70px; padding-bottom: calc(73px + env(safe-area-inset-bottom)); }
+  .flight-deck .topbar { padding: 0 12px 12px; }
+  .flight-deck .brand { font-size: clamp(16px, 4.7vw, 22px); letter-spacing: .035em; }
+  .flight-deck .brand > svg { width: 24px; height: 24px; flex-shrink: 0; padding: 3px; }
+  .flight-deck .connection #connect { min-height: 42px; padding-inline: 8px; }
+  .flight-deck .connection .badge { background: transparent; border: 0; }
+  .flight-deck .shell { padding-top: 9px; }
+  .chainbar-links a, .flight-deck .view-tools .guide-toolbar > button, .flight-deck .view-tools .spectator-tools summary { font-size: 12px; }
+  .flight-deck .chainbar { font-size: 10px; flex-direction: row; align-items: center; gap: 8px; }
+  .flight-deck .tabs { gap: 3px; }
+  .flight-deck .tabs button[data-tab], .flight-deck .tabs .tab-link { font-size: 12px; padding-inline: 9px; }
+  .flight-deck .mobile-game-nav {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 31;
+    border-color: var(--ui-border);
+    background: #111b2af5;
+  }
+  .flight-deck .mobile-game-nav button { font: 650 11px/1.25 system-ui, sans-serif; border-radius: 8px; text-transform: none; letter-spacing: 0; color: var(--ui-muted); }
+  .flight-deck .mobile-game-nav button.active { background: #433322 !important; color: var(--ui-accent); box-shadow: none; }
+  .flight-deck .scene-shell .arena .race-ship.ready:not(.racer) { top: 10px; }
+  .flight-deck .scene-shell .arena .race-ship.ready > small { font-size: 11px; padding: 3px; }
+  .flight-deck .scene-hud .stat span, .flight-deck .scene-hud .cycle-pool-values small { font-size: 9px; }
+  .flight-deck .scene-shell .boost-preview #boost-availability, .flight-deck .scene-shell #boost-rules { font-size: 11px; }
+  .flight-deck .scene-shell .armory .inline-form button { min-width: 0; min-height: 44px; }
+  .flight-deck .scene-shell .armory .inline-form input { min-height: 44px; }
+  .flight-deck #fleet-cards { grid-template-columns: 1fr; }
+  .flight-deck .ship-art img { width: 100% !important; }
+  .flight-deck .ship-checkout .inline-form button:last-child { min-width: 0; }
+  .flight-deck .game-dialog { max-height: 83dvh; }
+}
+
+.flight-deck .profile-referral-card { border-color: #796448; }
+.profile-referral-card > h2 { margin-bottom: 12px; }
+.referral-benefits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 0 12px;
+}
+.referral-benefits > div { padding: 9px 11px; border-radius: 8px; background: var(--ui-raised); }
+.referral-benefits dt { color: var(--ui-accent); font-size: 12px; font-weight: 700; }
+.referral-benefits dd { margin: 3px 0 0; color: var(--ui-muted); font-size: 13px; }
+.referral-benefits strong { color: var(--ui-text); }
+.profile-referral-card #profile-referrals p { margin: 7px 0; overflow-wrap: anywhere; }
+.referral-share { display: flex; gap: 8px; margin-top: 10px; }
+.referral-share input { flex: 1; min-width: 0; }
+.referral-share button { flex-shrink: 0; }
+#profile-referral-feedback { margin: 6px 0 0; }
+@media (max-width: 640px) {
+  .referral-benefits { grid-template-columns: 1fr; }
+  .referral-share { flex-direction: column; }
+}
+
+.address-list { margin-top: 16px; }
+.address-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 5px 16px;
+  padding: 14px 0;
+  border-top: 1px solid var(--ui-border);
+}
+.address-row strong { color: var(--ui-muted); font-size: 13px; }
+.address-row code, .activity-contract {
+  display: block;
+  font: 14px/1.55 ui-monospace, monospace;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  user-select: all;
+  color: var(--ui-text);
+}
+.address-row button { grid-column: 2; grid-row: 1 / 3; min-width: 76px; min-height: 44px; padding: 7px 12px; font-size: 13px; }
+#treasury-addresses .address-row:first-child strong { color: var(--ui-accent); }
+.funding-note { margin: 8px 0 0; padding: 12px 14px; background: var(--ui-raised); border-radius: 8px; font-size: 14px; }
+#treasury-balances > div { flex-wrap: wrap; gap: 6px 16px; }
+#treasury-balances small { overflow-wrap: anywhere; }
+.activity-contract { width: 28ch; margin-top: 4px; font-size: 12px; color: var(--ui-muted); }
+@media (max-width: 640px) {
+  .address-row { gap: 6px; }
+  .address-row code { grid-column: 1 / -1; font-size: 13px; }
+  .address-row button { grid-row: 1; }
+  #treasury-balances small { width: 100%; }
+}
+
+#provide-form, #keeper-form { margin-top: 20px; padding: 18px; }
+#provide-form h3, #keeper-form h3 { margin-bottom: 6px; }
+#provide-form p, #keeper-form p { margin: 0; color: var(--ui-muted); overflow-wrap: anywhere; }
+.provide-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin: 15px 0 8px; }
+.provide-controls label { flex: 1 1 230px; min-width: 0; max-width: 360px; }
+.provide-controls input { width: 100%; font-size: 16px; }
+.provide-controls button { min-height: 48px; }
+#provide-form #provide-feedback:not(:empty), #keeper-form #keeper-feedback:not(:empty) { margin-top: 8px; color: #a7f9e3; }
+#provide-form #provide-feedback.error, #keeper-form #keeper-feedback.error, #keeper-form #keeper-net.error { color: #ffb6ae; }
+#keeper-summary { gap: 12px 32px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+#keeper-summary span { color: var(--ui-muted); font-size: 13px; }
+#keeper-held { color: var(--ui-blue); }
+#keeper-funding:not([hidden]) + #keeper-cost { margin-top: 16px; }
+#keeper-cost summary { cursor: pointer; color: var(--ui-muted); font-weight: 600; }
+#keeper-form #keeper-net:not(:empty) { margin-top: 6px; }
+@media (max-width: 640px) {
+  .provide-controls label, .provide-controls button { width: 100%; max-width: none; }
+}
+
+.practice-callout { display: flex; align-items: center; gap: 14px; padding: 12px 18px; margin-bottom: 14px; border-radius: 10px; border: 1px solid #506782; background: linear-gradient(105deg, #21334b, #121b2c); text-decoration: none; color: var(--ui-accent); }
+.practice-callout:hover { border-color: var(--ui-accent); }
+.practice-callout span { font-size: 13px; color: var(--ui-text); }
+.practice-callout b { margin-left: auto; }
+@media (max-width: 580px) {
+  .practice-callout { display: grid; grid-template-columns: 1fr auto; gap: 1px; padding: 8px 12px; }
+  .practice-callout b { grid-column: 2; grid-row: 1 / 3; }
+  .practice-callout span { font-size: 12px; }
+}
+
+/* SpaceUSD estimates share the same visual treatment in the cards and checkout. */
+.flight-deck main { scroll-margin-top: calc(var(--header-height) + 70px); }
+#returns-basis { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin: 0 0 16px; font-size: 13px; line-height: 1.55; color: var(--ui-muted); }
+#returns-basis strong { color: var(--ui-text); font-size: 15px; }
+#returns-basis span { color: var(--ui-blue); }
+#returns-basis small { width: 100%; font-size: 12px; }
+.flight-deck .hangar-tip { background: #0a1626de; border-color: var(--ui-accent); border-radius: 0 10px 10px 0; color: var(--ui-text); }
+.flight-deck .hangar-tip b { color: var(--ui-accent); }
+.flight-deck .hangar-intro p { color: #e1ebfa; text-shadow: 0 1px 5px #000; }
+.flight-deck .ship-card-body { min-width: 0; }
+@media (max-width: 640px) {
+  #returns-basis { gap: 3px 12px; font-size: 12px; }
+  #returns-basis strong { width: 100%; }
+  #returns-basis small { margin-top: 4px; }
+  .flight-deck .ship-card-body { padding-right: 12px; }
+  .flight-deck .ship-card-body > .ship-activation { line-height: 1.45; }
+  .flight-deck .ship-upgrade-actions button { padding-inline: 5px; }
+  .flight-deck [data-panel=hangar] .panel .section-head { flex-wrap: wrap; }
+  .flight-deck [data-panel=hangar] .hangar-intro { background-image: linear-gradient(90deg, #061322ed, #06132288), url('/assets/ui/scene-hangar.webp'); }
+}
+.ship-returns:not(:empty) {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 12px;
+  padding: 12px 14px; margin: 14px 0; border-radius: 10px;
+  background: #0c1624; border: 1px solid #344962; font-variant-numeric: tabular-nums;
+}
+.ship-returns .return-metric > span { display: flex; align-items: center; gap: 5px; font-size: 12px; color: var(--ui-muted); }
+.ship-returns .return-metric > strong { display: block; color: var(--ui-blue); font: 700 22px/1.25 Rajdhani,system-ui,sans-serif; overflow-wrap: anywhere; }
+.ship-returns .return-metric:nth-child(2) > strong { color: var(--ui-accent); }
+.ship-returns > small { grid-column: 1/-1; color: #b7c8dc; font-size: 12px; line-height: 1.45; }
+.flight-deck .ship-returns button.return-info {
+  display: inline-grid; place-items: center; margin: 0; width: 20px; min-width: 20px; height: 20px; min-height: 20px;
+  padding: 0; border-radius: 50%; font: 700 13px/1 Georgia,serif; color: #c1e6ff; border: 1px solid #557897; background: #1a2e44;
+}
+.ship-returns .return-info:is(:hover,:focus-visible) { background: #315576; border-color: var(--ui-blue); }
+.return-tooltip {
+  position: fixed; inset: auto; margin: 0; width: min(320px, calc(100vw - 20px)); max-height: 65dvh;
+  background: #1a2b41; color: #e6f3ff; border: 1px solid #6287aa; padding: 13px 15px;
+  box-shadow: 0 14px 35px #02091388; border-radius: 10px; font: 13px/1.55 system-ui,sans-serif; text-align: left;
+}
+.return-tooltip:not(:popover-open) { display: none; }
+#workshop-returns { max-width: 680px; }
+@media (max-width: 850px) {
+  .card-returns.ship-returns:not(:empty) { grid-template-columns: 1fr; gap: 5px; padding: 9px; }
+  .card-returns .return-metric { display: flex; align-items: center; justify-content: space-between; gap: 5px; flex-wrap: wrap; }
+  .card-returns .return-metric > span { font-size: 11px; }
+  .card-returns .return-metric > strong { font-size: 18px; }
+  .card-returns > small { font-size: 11px; }
+}
+
+.ship-returns > .return-caveat { border-top: 1px solid var(--ui-border); padding-top: 7px; color: #a9bad0; }
+
+/* Keep page tools on one line and put chain diagnostics by the event index. */
+.flight-deck .view-tools { margin: 10px 0 14px; scroll-margin-top: calc(var(--header-height) + 66px); }
+.flight-deck .guide-toolbar { gap: 7px; }
+.flight-deck .guide-toolbar .tour-reopen { margin: 0; height: 42px; min-height: 42px; padding: 3px 12px 3px 6px; color: var(--ui-blue); background: #13293a; border-color: #365b73; }
+.flight-deck .guide-toolbar .tour-reopen img { width: 39px; height: 32px; }
+.flight-deck:not(.practice) .chainbar { border-top: 1px solid var(--ui-border); margin-top: 30px; padding: 16px 0 0; }
+.flight-deck:not(.practice) footer { margin-top: 12px; padding-top: 12px; border: none; }
+.flight-deck:not(.practice) .tabs { justify-content: space-between; }
+.flight-deck .tabs button[data-tab].selected { box-shadow: inset 0 -2px #efbb73; }
+.flight-deck:not(.practice) .practice-callout { background: linear-gradient(95deg, #123043f2, #0d2339d9), url('/assets/ui/scene-nebula.webp') center 40% / cover; border-color: #39647d; padding-block: 10px; }
+.flight-deck:not(.practice) .practice-callout strong { font: 700 22px/1.1 Rajdhani, sans-serif; color: #f2f7ff; }
+.flight-deck:not(.practice) .practice-callout span { color: #bbd3e6; }
+.flight-deck:not(.practice) .practice-callout b { color: var(--ui-blue); font-size: 13px; }
+.flight-deck:not(.practice) .scene-shell .arena .fleet-preview .race-ship img { opacity: .95; filter: drop-shadow(0 12px 16px #020818b3); }
+.flight-deck .scene-shell .arena .fleet-preview .race-ship small { width: fit-content; margin: 0 auto; padding: 3px 10px; border-radius: 6px; background: #0a162be0; color: #cae3fa; font-size: 12px; }
+#spectator-prompt { position: absolute; bottom: 17px; left: 18px; right: 18px; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 16px; background: #071323e8; border: 1px solid #4b617a; border-radius: 10px; color: #c6dbf3; font-size: 14px; z-index: 3; }
+#spectator-prompt button { white-space: nowrap; min-height: 42px; font-size: 13px; }
+#pilot-stats:empty { display: none; }
+.flight-deck .scene-shell .boost-card[data-boost=heal]:disabled { opacity: 1; background: #0c132077; border-color: #41526b; cursor: not-allowed; }
+.flight-deck .scene-shell .boost-card[data-boost=heal]:disabled .boost-icon { filter: grayscale(1) brightness(.42); transform: none; }
+.flight-deck .scene-shell .boost-card[data-boost=heal]:disabled strong { color: #97a6bc; }
+.flight-deck .scene-shell .boost-card[data-boost=heal]:disabled .boost-card-stat { color: #c0cbdb; }
+.flight-deck .scene-shell .boost-card-stat { font-size: 11px; }
+.flight-deck .scene-shell #boost-effect, .flight-deck .scene-shell .boost-preview #boost-availability { font-size: 13px; }
+.flight-deck .scene-shell .boost-stat-grid dt, .flight-deck .scene-shell .boost-preview > small { font-size: 11px; }
+.flight-deck .scene-shell .boost-preview > small { color: var(--ui-muted); }
+.flight-deck .scene-shell .armory .inline-form button { min-height: 44px; }
+.flight-deck .scene-shell .armory .inline-form input { min-height: 44px; }
+/* Ship comparison and checkout */
+.flight-deck [data-panel=hangar] .hangar-intro { min-height: 132px; padding: 22px 26px; background-image: linear-gradient(95deg,#071324ef 0%,#091525b5 40%,#0b172a26 85%), url('/assets/ui/scene-hangar.webp'); }
+.flight-deck .hangar-intro h1 { line-height: 1; margin: 0 0 6px; }
+.flight-deck .hangar-intro .eyebrow { margin-bottom: 6px; }
+.hangar-price { flex: none; padding: 13px 18px; border-radius: 10px; border: 1px solid #65829794; background: #081426e8; color: var(--ui-muted); font-size: 12px; }
+.hangar-price strong { display: block; margin-top: 2px; color: var(--ui-accent); font: 700 24px/1.2 Rajdhani,sans-serif; }
+#returns-basis { max-width: none; padding: 0 3px; }
+#fleet-cards .fleet-ship { --ship-tint: #91dbff; display: flex; flex-direction: column; align-items: stretch; }
+#fleet-cards .tank { --ship-tint: #88e4cc; }
+#fleet-cards .fighter { --ship-tint: #ffb19a; }
+#fleet-cards .ship-card-head { position: relative; z-index: 1; padding: 14px 18px 0; border: 0; color: var(--ship-tint); font: 700 11px/1.3 system-ui,sans-serif; text-transform: uppercase; letter-spacing: .12em; }
+#fleet-cards .ship-card-head b { font-size: 10px; }
+#fleet-cards .ship-art { position: relative; height: clamp(155px,14vw,200px); background: radial-gradient(ellipse closest-side, color-mix(in srgb, var(--ship-tint) 20%, transparent), transparent); }
+#fleet-cards .ship-art::after { height: 18px; width: 60%; border-color: color-mix(in srgb,var(--ship-tint) 28%,transparent); box-shadow: 0 0 24px #a5e4cb0d; }
+#fleet-cards .ship-art img { object-fit: contain; width: 94% !important; height: 100% !important; max-height: clamp(155px,14vw,200px); filter: drop-shadow(0 14px 11px #020713aa); }
+#fleet-cards .ship-card-body { display: flex; flex-direction: column; flex: 1; padding: 14px 18px 18px; }
+#fleet-cards .ship-card-body h2 { font-size: 28px; line-height: 1.1; }
+#fleet-cards .ship-card-body p { margin: 3px 0 12px; min-height: 0; }
+.ship-specs { display: flex; gap: 22px; margin: 0 0 12px; padding: 10px 0; border-block: 1px solid #35435a; }
+.ship-specs dt { font-size: 11px; color: var(--ui-muted); }
+.ship-specs dd { color: var(--ship-tint); font: 700 20px/1.25 Rajdhani,sans-serif; margin: 0; }
+#fleet-cards .card-returns { margin: auto 0 12px; }
+#fleet-cards .ship-upgrade-actions { margin-top: 0; }
+#fleet-cards .ship-upgrade-actions button { padding: 9px 5px; font-size: 13px; }
+#fleet-cards .ship-activation { padding-bottom: 10px; }
+#ship-checkout { scroll-margin-block: 145px 90px; }
+#checkout-connect { margin-top: 16px; min-height: 44px; }
+#ship-quote { margin: 14px 0; font-size: 15px; overflow-wrap: anywhere; }
+#ship-form.view-only button { display: none; }
+.pip-active #ship-form.view-only button { display: inline-flex; justify-content: center; }
+@media (max-width: 960px) {
+  #fleet-cards .ship-card-head { padding: 12px 12px 0; }
+  #fleet-cards .ship-card-body { padding: 12px; }
+  #fleet-cards .ship-upgrade-actions button { font-size: 12px; }
+  .flight-deck .scene-shell .boost-card-stat { font-size: 10px; }
+  .flight-deck .tabs { justify-content: flex-start; }
+}
+@media (max-width: 720px) {
+  .flight-deck .shell { padding-inline: 12px; }
+  .flight-deck .view-tools { gap: 6px; margin: 8px 0 12px; }
+  .flight-deck .view-tools .guide-toolbar { min-width: 0; flex: 1; gap: 5px; }
+  .flight-deck .view-tools .guide-toolbar > button, .flight-deck .view-tools .spectator-tools summary, .practice #restart { white-space: nowrap; padding-inline: 8px; font-size: 12px; }
+  .flight-deck .guide-toolbar .tour-reopen { padding: 4px 5px; max-width: 152px; gap: 4px; }
+  .flight-deck .tour-reopen span { overflow: hidden; text-overflow: ellipsis; }
+  .flight-deck .tour-reopen::after { display: none; }
+  .flight-deck .tour-reopen img { width: 30px; height: 27px; }
+  .flight-deck .view-tools .guide-toolbar > .info-button { width: 32px; min-width: 32px; }
+  .flight-deck .view-tools .watch { top: 48px; }
+  .flight-deck:not(.practice) .practice-callout { gap: 4px 10px; padding: 12px; }
+  .flight-deck:not(.practice) .practice-callout span { font-size: 11px; }
+  .flight-deck:not(.practice) .practice-callout strong { font-size: 19px; }
+  .flight-deck:not(.practice) .practice-callout b { font-size: 12px; }
+  #spectator-prompt { bottom: 10px; left: 10px; right: 10px; font-size: 12px; padding: 9px; }
+  #spectator-prompt button { font-size: 12px; padding-inline: 9px; }
+  .flight-deck [data-panel=hangar] .hangar-intro { display: block; padding: 18px; background-image: linear-gradient(90deg,#061322f5,#0613229c), url('/assets/ui/scene-hangar.webp'); }
+  .hangar-price { margin-top: 12px; padding: 8px 10px; display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; font-size: 11px; }
+  .hangar-price strong { margin: 0; font-size: 18px; }
+  .flight-deck #fleet-cards { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  #fleet-cards .fleet-ship { display: grid; grid-template-columns: minmax(0,43%) minmax(0,57%); align-items: center; }
+  #fleet-cards .ship-card-head { grid-column: 1/-1; padding: 13px 15px 4px; }
+  #fleet-cards .ship-art { height: 135px; }
+  #fleet-cards .ship-art img { max-height: 135px; width: 104% !important; }
+  #fleet-cards .ship-card-body { display: contents; }
+  #fleet-cards .ship-card-body > :is(h2,p,.ship-specs) { grid-column: 2; margin-right: 12px; }
+  #fleet-cards .ship-card-body > h2 { grid-row: 2; align-self: end; font-size: 25px; }
+  #fleet-cards .ship-card-body > p { grid-row: 3; font-size: 12px; line-height: 1.45; margin-bottom: 6px; }
+  #fleet-cards .ship-specs { grid-row: 4; align-self: start; padding: 6px 0; gap: 10px; justify-content: space-between; border-bottom: 0; }
+  #fleet-cards .ship-specs dt { font-size: 10px; }
+  #fleet-cards .ship-specs dd { font-size: 17px; }
+  #fleet-cards .ship-art { grid-row: 2/5; grid-column: 1; }
+  #fleet-cards .ship-card-body > :not(h2,p,.ship-specs) { grid-column: 1/-1; margin-inline: 13px; }
+  #fleet-cards .ship-upgrade-actions { margin-bottom: 13px; }
+  #fleet-cards .ship-upgrade-actions button { flex-basis: 0; }
+  #fleet-cards .card-returns:not(:empty) { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 6px 10px; }
+  #fleet-cards .card-returns .return-metric { display: grid; gap: 1px; }
+  #fleet-cards .card-returns .return-metric > strong { font-size: 20px; }
+  #fleet-cards .card-returns > small { font-size: 12px; }
+  #ship-form.view-only label:last-of-type { grid-column: 1 / -1; }
+  #checkout-connect { width: 100%; }
+  .flight-deck .scene-shell .boost-card-stat { font-size: 9px; }
+  .flight-deck .scene-shell .boost-icon { max-width: 100%; }
+  .flight-deck .scene-shell .boost-icon > svg { left: 50%; transform: translateX(-50%); }
+  .flight-deck .scene-shell .boost-preview #boost-availability { font-size: 12px; }
+}
+@media (max-width: 480px) {
+  .flight-deck .view-tools .guide-toolbar > button.tour-reopen { width: 44px; flex-shrink: 0; justify-content: center; padding: 3px; }
+  .flight-deck .tour-reopen span { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+  .flight-deck .view-tools .guide-toolbar > button.tour-reopen img { width: 36px; height: 32px; }
+  .flight-deck .scene-shell .arena .race-ship > small { text-wrap: balance; }
+}
+@media (max-width: 360px) {
+  .flight-deck .view-tools .guide-toolbar > button, .flight-deck .view-tools .spectator-tools summary, .practice .view-tools #restart { font-size: 11px; padding-inline: 6px; }
+  #fleet-cards .ship-specs { gap: 5px; flex-wrap: wrap; }
+}
+
+
+#pending-draws { margin: 14px 0; padding: 14px; background: #102b38; border: 1px solid #477884; border-radius: 10px; }
+#pending-draws p { margin: 0; font-size: 14px; line-height: 1.5; color: #d7f4ff; overflow-wrap: anywhere; }
+#pending-draws button, #finish-draw { margin: 12px 0 0; padding: 11px 16px; background: var(--ui-accent); border-color: transparent; color: #152034; min-height: 44px; font-size: 14px; }
+#draw-stage .draw-steps .done { color: #91e2c4; border-color: #599b94; }
+#draw-stage .draw-steps .done::before {
+  content: ""; display: inline-block; width: .65em; height: .32em; margin: 0 .4em .2em 0;
+  border: solid currentColor; border-width: 0 0 2px 2px; transform: rotate(-45deg);
+}
+#draw-stage[data-stage=ready] .draw-orb, #draw-stage[data-stage=error] .draw-orb { display: none; }
+#draw-stage[data-stage=ready], #draw-stage[data-stage=error] { padding-block: 12px; }
+#draw-status { overflow-wrap: anywhere; }
+#draw-dialog .draw-steps span { font-size: 12px; padding: 6px; }
+#draw-dialog .draw-note { font-size: 13px; }
+@media (max-width: 640px) {
+  #pending-draws button, #finish-draw { width: 100%; }
+  #draw-dialog .draw-steps span { font-size: 11px; }
+}
+
+#draw-stage[data-stage=confirming] .draw-steps span.done { color: #91e2c4; border-color: #599b94; }
+@media (max-width: 640px) { .flight-deck .recruitment-bay .recruitment-hero { opacity: .14; } }
+
+#draw-countdown:not([hidden]) {
+  display: inline-block; margin: 0 auto 12px; padding: 5px 12px; border-radius: 20px;
+  font: 650 13px/1.4 system-ui, sans-serif; font-variant-numeric: tabular-nums;
+  color: var(--ui-blue); background: #102b38; border: 1px solid #477884;
+}
+.flight-deck .scene-shell .armory #boost-form button { white-space:nowrap; height:auto; min-height:44px; padding:10px 8px; width:100%; }
+.practice .scene-shell .armory #boost-form[data-kind=heal] button { grid-column:1/-1; }
+@media (max-width:640px) {
+  .flight-deck .scene-shell .armory #boost-form { grid-template-columns:minmax(0,1fr); gap:8px; }
+  .flight-deck .scene-shell .armory #boost-form button { grid-column:1/-1; }
+}
+.flight-deck .score-metric strong, .flight-deck #pilot-distance, .flight-deck #pilot-speed, .flight-deck #pilot-acceleration { font-variant-numeric:tabular-nums; white-space:nowrap; overflow-wrap:normal; }
+.flight-deck .race-distance, #pilot-distance[role=button] { cursor:help; }
+.distance-detail { color:var(--ui-blue); background:#102332; padding:15px; border:1px solid #477884; border-radius:12px; max-width:90vw; overflow-wrap:anywhere; }
+#ship-quote button { margin:8px 4px; padding:10px; white-space:normal; width:auto; font-size:14px; }
+
+/* Boost use is a secondary metric. Keep the breakdown off the moving board. */
+.flight-deck .score-identity .boost-badge {
+  display:block; width:fit-content; max-width:100%; min-height:32px; margin:4px 0 0;
+  padding:4px 9px; color:var(--ui-blue); background:#142c3b; border:1px solid #33586d;
+  font:650 12px/1.35 system-ui,sans-serif; text-transform:none; letter-spacing:0;
+  border-radius:8px; overflow-wrap:anywhere; white-space:normal; text-align:left;
+}
+.boost-badge span { color:var(--ui-accent); font-size:11px; }
+.boost-popup:popover-open { position:fixed; inset:0; margin:auto; width:min(440px,calc(100vw - 28px)); max-height:85dvh; overflow:auto; overflow-wrap:anywhere; padding:20px; }
+.boost-popup::backdrop { background:#050b15a8; }
+.boost-popup h3 { margin:6px 0 10px; }
+.boost-lifetime .section-head { flex-wrap:wrap; gap:8px; margin:0; }
+.boost-lifetime h2 { margin:0; }
+.boost-lifetime strong, .boost-popup strong, .clan-card .clan-activity { color:var(--ui-blue); font-variant-numeric:tabular-nums; overflow-wrap:anywhere; }
+.boost-mix { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px; margin:14px 0 0; }
+.boost-mix div { border:1px solid var(--ui-border); background:#0d1928; border-radius:8px; padding:10px; }
+.boost-mix dt { font:500 12px/1.35 system-ui,sans-serif; color:var(--ui-muted); }
+.boost-mix dd { margin:3px 0 0; font:700 19px/1.25 Rajdhani,sans-serif; font-variant-numeric:tabular-nums; overflow-wrap:anywhere; }
+.boost-mix [data-kind=speed] dd { color:#80e7e1; }
+.boost-mix [data-kind=acceleration] dd { color:#ffd18d; }
+.boost-mix [data-kind=temporary] dd { color:#c6a9ff; }
+.boost-mix [data-kind=rocket] dd { color:#ffb49a; }
+.boost-mix [data-kind=heal] dd { color:#99e5bd; }
+.boost-popup .boost-mix { grid-template-columns:repeat(2,minmax(0,1fr)); margin-bottom:12px; }
+.boost-frequency { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-top:12px; color:var(--ui-muted); font-size:13px; }
+.boost-frequency progress { flex:1; min-width:90px; max-width:300px; height:8px; margin:0; accent-color:#80e7e1; }
+.clan-card .clan-activity { display:block; margin-top:9px; font-size:13px; }
+@media (max-width:680px) {
+  .boost-mix { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .boost-mix div { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; padding:8px; gap:4px; }
+  .boost-mix dd { font-size:17px; margin:0; }
+  .boost-mix dt { font-size:11px; }
+  .boost-frequency progress { max-width:none; }
+  .flight-deck .score-identity .boost-badge { font-size:11px; padding-inline:6px; }
+}
+
+/* Give the intermission clock space for hours, even on narrow screens. */
+.scene-hud #race-stats.countdown { grid-template-columns: 1fr 1fr 1.4fr .8fr; }
+.scene-hud #race-stats.countdown #race-elapsed {
+  color: var(--ui-blue); font-variant-numeric: tabular-nums; letter-spacing: 0;
+  font-size: clamp(17px, 2vw, 25px); white-space: nowrap;
+}
+@media (max-width: 430px) {
+  .scene-hud #race-stats.countdown .stat { padding-inline: 3px; }
+  .scene-hud #race-stats.countdown .stat span { letter-spacing: 0; white-space: nowrap; }
+  .scene-hud #race-stats.countdown .stat small { left: 3px; }
+  .scene-hud #race-stats.countdown #race-elapsed { font-size: clamp(14px, 4.5vw, 18px); }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101725">
+  <meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'">
+  <link rel="icon" href="data:,">
+  <title>Practice race · Spaceship Racer</title>
+  <link rel="stylesheet" href="/assets/app.css">
+  <link rel="stylesheet" href="/assets/practice.css">
+  <script defer src="/assets/practice.js"></script>
+</head>
+<body class="flight-deck practice" data-view="game">
+  <div class="stars" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="/game"><span>SPACESHIP<span class="accent">RACER</span><small>FLIGHT DECK</small></span></a>
+    <div class="connection"><span class="badge">Practice mode</span><button id="toggle">Start race ▸</button></div>
+  </header>
+  <div class="shell">
+    <div class="chainbar"><span>Simulated balances</span><div class="chainbar-links"><a href="/game">Exit practice ↗</a></div></div>
+    <nav class="tabs" aria-label="Flight deck sections">
+      <a class="tab-link" href="/presale">Presale</a><button data-tab="game" class="selected" aria-current="page">Practice race</button><button data-tab="hangar">Hangar</button><button data-tab="inventory">NFT inventory</button><button data-tab="market">Marketplace</button><button data-tab="clans">Clans</button><button data-tab="profile">Profile</button><button data-tab="treasury">Treasury</button><button data-tab="activity">Activity</button>
+    </nav>
+    <div class="view-tools">
+      <div class="guide-toolbar"><button class="secondary" popovertarget="practice-help">Getting started</button><button class="info-button" popovertarget="practice-help" aria-label="How races work">i</button></div>
+      <button id="restart" class="secondary">Restart race</button>
+    </div>
+    <main><!-- race-panel --></main>
+    <footer><a href="/game">Return to the flight deck ↗</a><a href="https://github.com/RenneBeau/spaceship-racer" target="_blank" rel="noopener noreferrer" aria-label="Spaceship Racer source on GitHub (opens in a new tab)">GitHub ↗</a></footer>
+  </div>
+  <nav class="mobile-game-nav" aria-label="Quick game navigation"><button data-jump="game" class="active">Race</button><button data-jump="hangar">Hangar</button><button data-jump="inventory">Inventory</button><button data-jump="market">Market</button><button data-jump="clans">Clans</button></nav>
+  <!-- race-result -->
+  <aside class="info-card" id="practice-help" popover><h3>Practice race</h3><p>Race four simulated pilots with a level 1 racer, tank and fighter. You each start with 1,000 simulated SRT. The race can end after any six-second window.</p><p>Overdrive, Afterburner and Warp cost 1 SRT each. Warp lasts up to 50 windows (five minutes) and increases both your winning odds and your chance of being targeted.</p><p>A level 1 fighter fires 500-damage rockets for 0.2 SRT each. Your tank shield absorbs hits first. Repair restores missing HP and shields at the quoted price.</p><button class="secondary" popovertarget="practice-help" popovertargetaction="hide">Close</button></aside>
+  <aside class="info-card" id="reward-help" popover><h3>Practice pools</h3><p>These local pools start at zero. The SpaceUSD estimate uses a simulated 1,000 SpaceUSD reserve at 25% annually. Executed boosts contribute 95% of spending to the SRT pool. Your distance determines your chance of winning points, not a guaranteed payout.</p><button class="secondary" popovertarget="reward-help" popovertargetaction="hide">Close</button></aside>
+  <aside class="info-card" id="multiplier-help" popover><h3>Race multiplier</h3><p>Each practice race draws a multiplier from ×1 to ×100 with the live game probabilities. The winner receives that many practice points. In live races, cycle points help determine reward shares.</p><button class="secondary" popovertarget="multiplier-help" popovertargetaction="hide">Close</button></aside>
+  <aside class="info-card" id="boost-calculation" popover><h3 id="boost-title"></h3><p id="boost-tip"></p><dl id="boost-calculation-stats" class="boost-stat-grid"></dl><p id="boost-stat-note"></p><button class="secondary" popovertarget="boost-calculation" popovertargetaction="hide">Close</button></aside>
+  <noscript>Enable JavaScript to run the practice race.</noscript>
+</body>
+</html>

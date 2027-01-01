@@ -1,0 +1,104 @@
+{
+  "chainId": "columbus-5",
+  "height": 31980296,
+  "admin": "terra1kmcxx30ddl7qnj5p74py7g6xm5x4dn2zmq6jem",
+  "keeper": "terra1j7ps96vhu58t0p8fk2j3vspfqvl2emhv58377g",
+  "contracts": {
+    "game": {
+      "address": "terra15v3qtq6q36zn8yamu9n0j0edv0w09xphhmwgfwz0kz9zerremu2q487rtp",
+      "codeId": 11811
+    },
+    "fleet": {
+      "address": "terra1663cdtuk060e0fdcgm4xkrpmvm7tm2g0zf72lsc8eqaht75m0sdsx6hj06",
+      "codeId": 11772
+    },
+    "equipment": {
+      "address": "terra1wp6dv9hy65zxq03mshy7jcrga8lctmvrz3g8q7gujquecdl6g34schephv",
+      "codeId": 11773
+    },
+    "rewards": {
+      "address": "terra1d935eskcwktay3cjtpufxu4x7qd79mjcusd4v8qma002ax9xnuqs5qz3v3",
+      "codeId": 11784
+    },
+    "clans": {
+      "address": "terra1acj639lett0tacs9qw3z6x0t2hmw3jdh70qkf9t3rctwuwm8mvuscfjrm9",
+      "codeId": 11779
+    },
+    "payments": {
+      "address": "terra1d935eskcwktay3cjtpufxu4x7qd79mjcusd4v8qma002ax9xnuqs5qz3v3",
+      "codeId": 11784
+    },
+    "capitalTreasury": {
+      "address": "terra1s2m3n3mj0s75wvthqel4l0v53wmt4f5x64208x9es7dcukx7rdeslyh5p6",
+      "codeId": 11783
+    },
+    "marketplace": {
+      "address": "terra14asrgh0mngmuy4fu370ra7qskryedl3uty9lu28rxddeqa7tlcjsnh0pf3",
+      "codeId": 11781
+    },
+    "recruitment": {
+      "address": "terra1qw6yms3v2cpev4jvefpjux9esek9lpqr8c8v84rkw76lkz3p572ql8ems8",
+      "codeId": 11782
+    },
+    "skins": {
+      "address": "terra1nqlsel9xy83alz09vplvkjsvcl5r2ttxq099e0jezmkm4nnh9nfsakzca0",
+      "codeId": 11780
+    },
+    "skinCollection": {
+      "address": "terra1j2x08ejhsxl30ehfs68lsg3deveej4205045paruvsk60xl72rnsvwrkzg",
+      "codeId": 11774
+    },
+    "randomness": {
+      "address": "terra1cs406d3fwchvphkw0l2pnyyr4rmkd9epjxd52ct82a2s28u2nq8sqz49ec",
+      "codeId": 11776
+    },
+    "pause": {
+      "address": "terra1re8d7kd6e9dzxdrpcwch70qfesctkswhygdgftd328ncydwst3eqftdwq4",
+      "codeId": 11771
+    },
+    "reinvestment": {
+      "address": "terra1d935eskcwktay3cjtpufxu4x7qd79mjcusd4v8qma002ax9xnuqs5qz3v3",
+      "codeId": 11784
+    },
+    "backingRewards": {
+      "address": "terra144mywe7u92du2rjvg6u6k6jxp3y6kpys0v6rke64dv2e2fl30yusaaqya9",
+      "codeId": 11794
+    },
+    "commanderCollection": {
+      "address": "terra1zpdlwp904c5dnnfxq0xmj44jlsqmwylfgwu4ck65r86pwdn2c9pq7jmktq",
+      "codeId": 11774
+    },
+    "liquidityEngine": {
+      "address": "terra14hlwsgqgapz69ltx36kp5anjx9t0szzl4m506mwvs8q97zhfktlqydsp3d",
+      "codeId": 11823
+    },
+    "tickVerifier": {
+      "address": "terra16mgz4ackm4l5hrwm32drdn4c8lvdt57pxjcs46zg24f862qpt54stq5cu6",
+      "codeId": 11777
+    }
+  },
+  "codeSha256": {
+    "11771": "7ce7ef6f3968c0554353fd0e8c3330df93c11502c56321209be59c2d45951236",
+    "11772": "b2ced4f28f1158811fab92b1b260d970233319028266833f10195a22c8abf9ad",
+    "11773": "2c54d19bc751461f417e807d839c0ee496383d6415d6dbd2b449d67e4554b9b9",
+    "11774": "2142f9e575cff76fa3daa34f9de8df62ba12186dcaee71874dd9903532d1cc4c",
+    "11776": "109d91f9c9a3dccb8935252f7e7dbe16cfe9d276ff4dc075fc05450c78255942",
+    "11777": "299627fecaf276d56199ee8bb6ebf6d85a3bdac7361bf9ea3fc2a4fcaa46c61e",
+    "11779": "1b75a7cc4971c5be380d556c81fb30490544a377446de497afaa429255aff8da",
+    "11780": "f24a02f43d001db75006cc8b4b3398a3e5a177e1e832f6746e371ebf93d16fb8",
+    "11781": "45292c5783a8a63c0881476c251ee40cfd240a8cb8640c3df79148bc680254ec",
+    "11782": "c2753a688c25f6468a700d5d381310d1511461e4be579296c7b821726f3d6bb0",
+    "11783": "50a6fbbcdac6c8eade6229ded2b7d3355adfc810e9cb342b33960c79e434400b",
+    "11784": "906a6ea5395516affbd1e5d24671c451907b786c0f5c81e2fea8f4486a4f418c",
+    "11794": "b48603f690a119333878cb5864a066c4422d59cd37177b8411c8bf5d0149ea7a",
+    "11811": "9d1cc21de0bfa5c24020c87e73e45368e46e12fc9cc1ab20bf11274ee0c28435",
+    "11823": "53d58cbbfdd24bd961b53efadf2a56bbcacbb7212a868622081bf834a3f9a08a"
+  },
+  "tokens": {
+    "cLUNC": "terra1437qslye72t7qmmahn4t5chz50r8a62g45phwkquwpyu2l62u6ksqssgdg",
+    "cUSTC": "terra1nap4dxh9tv35v0ynd9m4k6zt6c0dq6weszc4j5m564kjls56hu7qcr56ch",
+    "UST1": "terra1f0eqgy9w7e5e7up97vjudqwx38tesf8ylx75x2lv3nwm0clry0pqmgfy72",
+    "SpaceUSD": "terra1cvd5cgrs8rrl96hte34n57497u5f9cwuv3e6ztxgetkx4uzmcdyswv79zl",
+    "SRT": "terra1q9fl6sug6pgyh7x6gaka5kf0f6glshlvuej8wf9ufd5jp0fje2xssunduh"
+  }
+}

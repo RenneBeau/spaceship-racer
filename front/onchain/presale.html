@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="See how Spaceship Racer's 15-day ship presale discount changes before the first race.">
+  <title>Fleet Presale · Spaceship Racer</title>
+  <link rel="stylesheet" href="/assets/presale.css">
+  <script defer src="/assets/presale.js"></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/presale"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5l7 7-7 7M12 5l7 7-7 7"/></svg><span>SPACESHIP<span class="accent">RACER</span><small>TERRA CLASSIC</small></span></a><nav aria-label="Main navigation"><a href="/game">Flight deck ↗</a></nav></header>
+  <main class="presale-shell">
+    <section class="presale-hero" aria-labelledby="presale-title">
+      <div class="hero-copy">
+        <div class="sale-heading"><p class="sale-state" id="sale-status" role="status">Checking presale…</p><span>Terra Classic</span></div>
+        <h1 id="presale-title">Build your fleet.<br><em>Race for rewards.</em></h1>
+        <p id="sale-intro">The launch discount drops from 50% to zero over 15 days.</p>
+        <div class="sale-metrics">
+          <div><span>Price per level</span><strong id="sale-price">—</strong></div>
+          <div><span>Discount</span><strong id="sale-discount">—</strong></div>
+          <div><span id="sale-timer-label">Time left</span><strong id="sale-timer">—</strong></div>
+        </div>
+        <div class="sale-actions">
+          <a id="checkout" class="checkout-link" href="/hangar">Explore the hangar ↗</a>
+          <a class="practice-link" href="/practice">▷ Free practice race</a>
+        </div>
+        <p class="sale-note" id="sale-note">Purchases depend on the on-chain schedule.</p>
+      </div>
+      <img class="sale-ship" src="/assets/ui/racer-showcase.webp" alt="Racer spaceship" fetchpriority="high">
+    </section>
+    <div class="sale-guide"><div id="presale-tour"></div><a href="/architecture">Field guide ↗</a></div>
+    <section class="curve-panel" aria-labelledby="curve-title">
+      <header class="curve-head"><div><p class="eyebrow">SHIP LEVELS</p><h2 id="curve-title">Discount timeline</h2><p id="timeline-dates">Day 0 is the opening of the presale.</p></div><div class="curve-range"><strong>50% → 0%</strong><span>OFF FULL PRICE</span></div></header>
+      <svg class="discount-chart" viewBox="0 0 640 248" role="img" aria-labelledby="chart-title chart-desc">
+        <title id="chart-title">Presale discount over time</title><desc id="chart-desc">The discount falls in a straight line from 50 percent at opening to zero at the end of day 15.</desc>
+        <defs><linearGradient id="chart-fill" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffb97a" stop-opacity=".35"/><stop offset="1" stop-color="#ffb97a" stop-opacity=".02"/></linearGradient></defs>
+        <path class="chart-grid" d="M56 24H616 M56 108H616 M56 192H616 M56 24V192 M243 24V192 M429 24V192 M616 24V192"/>
+        <path d="M56 24 616 192H56Z" fill="url(#chart-fill)"/>
+        <path class="chart-line" d="M56 24 616 192"/>
+        <g class="chart-labels"><text x="45" y="29" text-anchor="end">50%</text><text x="45" y="113" text-anchor="end">25%</text><text x="45" y="197" text-anchor="end">0%</text><text id="day-start" x="56" y="224" text-anchor="start">Day 0</text><text id="day-third" x="243" y="224" text-anchor="middle">Day 5</text><text id="day-two-thirds" x="429" y="224" text-anchor="middle">Day 10</text><text id="day-end" x="616" y="224" text-anchor="end">Day 15</text></g>
+        <g id="chart-position" visibility="hidden">
+          <line id="chart-marker-line" class="marker-line" x1="56" x2="56" y1="24" y2="192"/>
+          <circle id="chart-marker" class="chart-marker" cx="56" cy="24" r="7"/>
+        </g>
+      </svg>
+      <p id="sale-estimate" class="sale-estimate">Checking the current discount…</p>
+    </section>
+    <section class="sale-details" aria-label="Presale details">
+      <article><span>01 / PAYMENT</span><h2>Six ways to pay</h2><p>LUNC, cLUNC, SpaceUSD, SRT, cUSTC or UST1. Keep LUNC for gas.</p></article>
+      <article><span>02 / FLEET</span><h2>Build before launch</h2><p>Racer for speed, Tank for defense, Fighter for rockets.</p></article>
+      <article><span>03 / RACING</span><h2>Race after the sale</h2><p>Your fleet joins automatically when racing begins.</p></article>
+    </section>
+    <footer><a href="/architecture">How the game works ↗</a><a href="/game">Open the flight deck ↗</a><a href="https://github.com/RenneBeau/spaceship-racer" target="_blank" rel="noopener noreferrer" aria-label="Spaceship Racer source on GitHub (opens in a new tab)">GitHub ↗</a></footer>
+  </main>
+</body>
+</html>
